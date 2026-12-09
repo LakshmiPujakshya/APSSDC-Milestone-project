@@ -304,10 +304,9 @@ gunicorn app:app
 
 # 👨‍💻 Author
 
-**Sunanda Rani Chowdary Chapa**
+**Pusuluri lakshmi pujakshya**
 
-GitHub: https://github.com/chsunandarani
-
+GitHub: https://github.com/LakshmiPujakshya/
 ---
 
 # ⭐ If you found this project useful, consider giving it a Star on GitHub!
